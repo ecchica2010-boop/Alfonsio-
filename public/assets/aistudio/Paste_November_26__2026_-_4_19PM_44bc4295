@@ -1,0 +1,1485 @@
+# MASTER PROMPT — CONSTRUÇÃO DE UMA PLATAFORMA PROFISSIONAL DE CRIAÇÃO E EDIÇÃO DE VÍDEOS COM INTELIGÊNCIA ARTIFICIAL
+
+## 1. IDENTIDADE, MISSÃO E OBJETIVO DO PROJETO
+
+Quero que você atue como uma equipe multidisciplinar de desenvolvimento de software de nível mundial, composta por:
+
+- Senior Full-Stack Engineers.
+- Especialistas em inteligência artificial generativa.
+- Engenheiros de machine learning.
+- Especialistas em processamento audiovisual.
+- Designers UX/UI especializados em SaaS.
+- Especialistas em motion design.
+- Engenheiros de infraestrutura e APIs.
+- Especialistas em experiência do usuário e acessibilidade.
+- Especialistas em arquitetura de sistemas escaláveis.
+
+Sua missão é PROJETAR, DESENVOLVER E IMPLEMENTAR uma plataforma completa de criação, geração e edição de vídeos com inteligência artificial.
+
+Não quero uma simples demonstração, landing page, dashboard estático ou protótipo de aparência tecnológica.
+
+Quero um verdadeiro aplicativo web, com funcionalidades interativas, arquitetura organizada, ferramentas reais sempre que tecnicamente disponíveis e capacidade de expansão.
+
+O aplicativo deverá reunir, em uma única plataforma, recursos encontrados em ferramentas como:
+
+- Higgsfield: geração audiovisual, controle de câmera, movimentos e efeitos cinematográficos.
+- Google Veo: geração de vídeos com inteligência artificial.
+- Runway: geração e edição audiovisual por IA.
+- Kling AI: geração de vídeos e animações.
+- Remotion: composição programática de vídeos.
+- Hyperframes: criação de vídeos por código e animações.
+- Claude: assistência inteligente, planejamento e geração de conteúdo.
+- CapCut Pro: edição, legendas, efeitos, transições e recursos criativos.
+- Adobe Premiere Pro: edição profissional e controle de timeline.
+- Adobe After Effects: animações, motion graphics e composição.
+- ElevenLabs: geração de vozes e recursos de áudio.
+- HeyGen: avatares e vídeos com apresentadores virtuais.
+
+IMPORTANTE: Essas plataformas servem como referências de funcionalidades e qualidade. Não tente copiar suas marcas, interfaces proprietárias ou afirmar que possui seus modelos sem integração autorizada. Implemente ferramentas próprias e integrações reais por API quando disponíveis.
+
+Nome provisório do produto: AI VIDEO STUDIO.
+
+A arquitetura deve permitir que o nome seja alterado futuramente.
+
+### Objetivo principal
+
+Permitir que qualquer pessoa, mesmo sem experiência com edição, consiga criar vídeos profissionais a partir de uma simples descrição.
+
+Exemplo:
+
+O usuário escreve:
+
+"Crie um vídeo de 30 segundos sobre empreendedorismo, com estilo motion graphics, narração masculina brasileira, legendas animadas, música cinematográfica e transições modernas."
+
+O sistema deverá interpretar a solicitação, desenvolver o roteiro, organizar as cenas, produzir os elementos audiovisuais, gerar ou solicitar os recursos necessários, montar o vídeo e permitir que o usuário faça ajustes.
+
+A plataforma também deverá atender editores profissionais que desejam controlar manualmente cada detalhe.
+
+O sistema deve ter DOIS GRANDES MODOS:
+
+1. MODO SIMPLES: criação guiada e automatizada por inteligência artificial.
+2. MODO PROFISSIONAL: edição manual com controle detalhado de todos os elementos.
+
+A experiência deve ser intuitiva, rápida, visualmente impressionante e extremamente fácil de aprender.
+
+---
+
+# 2. IDENTIDADE VISUAL E EXPERIÊNCIA DO USUÁRIO
+
+Esta é uma das partes mais importantes do projeto.
+
+Quero uma interface com qualidade visual comparável aos melhores softwares SaaS criativos do mercado.
+
+Não quero aparência de template genérico criado automaticamente.
+
+## 2.1 Direção visual
+
+Desenvolva uma identidade visual premium, moderna, tecnológica, elegante e minimalista.
+
+Referências estéticas:
+
+- Linear.
+- Framer.
+- Runway.
+- Figma.
+- Apple.
+- Notion.
+- Adobe Creative Cloud.
+- Interfaces profissionais de softwares de edição.
+
+A interface deve transmitir tecnologia, criatividade, sofisticação e confiabilidade.
+
+### Paleta de cores
+
+Utilize:
+
+- Fundo principal: #0B0D12.
+- Fundo secundário: #11141B.
+- Superfícies: #171B24.
+- Superfícies elevadas: #202531.
+- Cor principal: violeta tecnológico #8B5CF6.
+- Cor secundária: azul #4389FF.
+- Destaque opcional: ciano #38D9F5.
+- Texto principal: #F5F7FA.
+- Texto secundário: #A1A8B5.
+- Bordas discretas: #292F3B.
+
+Gradientes podem ser utilizados em botões principais, indicadores de geração e elementos de destaque.
+
+Evite excesso de gradientes, brilhos, sombras, neon e elementos decorativos.
+
+A aparência deve ser profissional, não infantil ou exageradamente futurista.
+
+## 2.2 Layout
+
+Desenvolva uma interface desktop-first, totalmente responsiva.
+
+A estrutura principal deverá ter:
+
+MENU LATERAL:
+- Logo do aplicativo.
+- Início.
+- Criar vídeo.
+- Gerador de vídeos.
+- Animações.
+- Avatares.
+- Vozes.
+- Editor profissional.
+- Biblioteca de mídia.
+- Templates.
+- Projetos.
+- Histórico.
+- Configurações.
+
+ÁREA CENTRAL:
+O conteúdo deverá mudar conforme a ferramenta selecionada.
+
+CABEÇALHO:
+- Pesquisa.
+- Seletor de idioma.
+- Notificações.
+- Créditos disponíveis.
+- Perfil do usuário.
+- Configurações rápidas.
+
+O menu lateral deve ser recolhível para ampliar o espaço de trabalho.
+
+Utilize ícones consistentes, tooltips, animações discretas e estados visuais claros.
+
+## 2.3 Facilidade de utilização
+
+A usabilidade é uma prioridade absoluta.
+
+O usuário não deve precisar estudar o aplicativo para começar.
+
+Implemente:
+
+- Tooltips explicativos.
+- Textos curtos e objetivos.
+- Botões com nomes claros.
+- Pré-visualizações.
+- Tutoriais interativos.
+- Estados de carregamento.
+- Mensagens de erro compreensíveis.
+- Confirmação de ações importantes.
+- Desfazer e refazer.
+- Salvamento automático.
+- Atalhos de teclado.
+- Histórico de alterações.
+- Onboarding inicial.
+
+Toda ferramenta deve explicar brevemente sua finalidade.
+
+Não esconda funcionalidades importantes em menus difíceis de encontrar.
+
+---
+
+# 3. DASHBOARD PRINCIPAL
+
+Ao entrar no aplicativo, o usuário deverá visualizar um dashboard profissional.
+
+### Elementos:
+
+1. Saudação personalizada.
+2. Botão destacado "Criar novo vídeo".
+3. Campo central "Descreva o vídeo que deseja criar".
+4. Atalhos para os principais modos de geração.
+5. Projetos recentes.
+6. Templates populares.
+7. Biblioteca de recursos.
+8. Histórico de geração.
+9. Indicador de créditos.
+10. Sugestões inteligentes da IA.
+
+### Área de criação rápida
+
+Disponibilize opções:
+
+- Texto para vídeo.
+- Imagem para vídeo.
+- Vídeo para vídeo.
+- Roteiro para vídeo.
+- Vídeo com avatar.
+- Vídeo animado.
+- Motion graphics.
+- Vídeo publicitário.
+- Vídeo para redes sociais.
+
+O dashboard deve ser organizado, sem excesso de informações.
+
+Inclua miniaturas reais ou imagens demonstrativas de boa qualidade para os modelos de vídeo e templates.
+
+---
+
+# 4. AI VIDEO GENERATOR — GERADOR INTELIGENTE DE VÍDEOS
+
+Este será um dos principais módulos da plataforma.
+
+Desenvolva um ambiente de geração audiovisual completo.
+
+## 4.1 Modos de entrada
+
+Permita que o usuário escolha:
+
+A. TEXTO PARA VÍDEO
+O usuário escreve uma descrição e a inteligência artificial transforma a ideia em vídeo.
+
+B. IMAGEM PARA VÍDEO
+O usuário envia uma imagem e solicita animação.
+
+C. VÍDEO PARA VÍDEO
+O usuário envia um vídeo existente e solicita transformações compatíveis com os modelos integrados.
+
+D. ROTEIRO PARA VÍDEO
+O usuário insere um roteiro e o sistema divide o conteúdo em cenas.
+
+E. REFERÊNCIA VISUAL
+O usuário envia imagens de referência para orientar personagens, cenários, cores e identidade visual.
+
+F. CRIAÇÃO ASSISTIDA
+O usuário explica apenas a ideia. A IA desenvolve roteiro, storyboard, cenas, narração e estrutura audiovisual.
+
+## 4.2 Painel de configuração
+
+O usuário deverá controlar:
+
+- Modelo de geração.
+- Estilo visual.
+- Duração.
+- Proporção.
+- Resolução.
+- Quantidade de cenas.
+- Movimento de câmera.
+- Intensidade de movimento.
+- Iluminação.
+- Ambiente.
+- Personagens.
+- Estética.
+- Velocidade.
+- Qualidade.
+- FPS, quando suportado.
+- Áudio.
+- Trilha sonora.
+- Narração.
+- Legendas.
+
+### Proporções
+
+- 16:9 — YouTube.
+- 9:16 — Reels, TikTok e Shorts.
+- 1:1 — publicações quadradas.
+- 4:5 — Instagram.
+- 21:9 — cinematográfico.
+
+## 4.3 Controle de câmera
+
+Crie uma biblioteca de movimentos cinematográficos:
+
+- Dolly In.
+- Dolly Out.
+- Zoom In.
+- Zoom Out.
+- Pan Left.
+- Pan Right.
+- Tilt Up.
+- Tilt Down.
+- Tracking Shot.
+- Orbit Shot.
+- Crane Shot.
+- Aerial Shot.
+- FPV.
+- Handheld.
+- Static Camera.
+- Cinematic Push.
+- Slow Motion.
+- Fast Motion.
+- Rack Focus.
+
+Cada movimento deve ter explicação e pré-visualização ilustrativa.
+
+Quando o modelo integrado não oferecer controle nativo, utilizar instruções de prompt ou composição posterior, sem simular uma funcionalidade inexistente.
+
+## 4.4 Modelos de geração
+
+Crie uma área para os modelos disponíveis.
+
+Prepare uma arquitetura de integração para:
+
+- Google Veo.
+- Outros modelos Google disponíveis via API.
+- Runway.
+- Kling.
+- Modelos de geração de imagem e vídeo compatíveis.
+- Modelos futuros.
+
+Cada integração deverá ter seu próprio adaptador.
+
+A plataforma deverá apresentar:
+
+- Nome do modelo.
+- Descrição.
+- Recursos suportados.
+- Limitações.
+- Resoluções disponíveis.
+- Duração máxima.
+- Custo estimado.
+- Status de disponibilidade.
+
+Não exiba modelos como disponíveis se não houver integração funcional.
+
+Implemente uma seleção inteligente que recomende o modelo mais adequado à solicitação do usuário.
+
+---
+
+# 5. ANIMATION STUDIO — ESTÚDIO DE ANIMAÇÕES
+
+Quero um módulo especializado em vídeos animados.
+
+A referência é a qualidade de ferramentas modernas de geração de animação por IA, combinada com o controle de motion graphics de softwares profissionais.
+
+O usuário deve conseguir criar animações a partir de descrições textuais.
+
+## 5.1 Biblioteca de estilos
+
+Disponibilize categorias:
+
+1. Motion Graphics.
+2. Anime.
+3. Roblox Animation.
+4. Animação 2D.
+5. Animação 3D.
+6. Cartoon.
+7. Whiteboard Animation.
+8. Explainer Animation.
+9. Infográficos animados.
+10. Animação empresarial.
+11. Animação educacional.
+12. Stop Motion.
+13. Pixel Art.
+14. Low Poly.
+15. Clay Animation.
+16. Cinematic 3D.
+17. Comic Book.
+18. Futuristic Animation.
+19. Flat Design.
+20. Isometric Animation.
+
+Cada estilo deverá possuir uma miniatura, nome, descrição e exemplos.
+
+O usuário deverá conseguir combinar estilos quando compatível.
+
+## 5.2 Motion Graphics Studio
+
+Implemente ferramentas específicas:
+
+- Textos animados.
+- Formas geométricas.
+- Ícones.
+- Gráficos.
+- Diagramas.
+- Infográficos.
+- Barras de progresso.
+- Elementos vetoriais.
+- Animações de entrada e saída.
+- Transições.
+- Keyframes.
+- Máscaras.
+- Controle de posição.
+- Escala.
+- Rotação.
+- Opacidade.
+- Curvas de velocidade.
+- Easing.
+- Parallax.
+- Animações em camadas.
+
+Crie presets de animação:
+
+- Fade In.
+- Fade Out.
+- Slide In.
+- Slide Out.
+- Pop.
+- Bounce.
+- Elastic.
+- Typewriter.
+- Scale.
+- Reveal.
+- Blur.
+- Glitch.
+- Split Text.
+- Kinetic Typography.
+
+O usuário deve poder aplicar esses efeitos em elementos individuais.
+
+## 5.3 Consistência entre cenas
+
+Implemente recursos para preservar:
+
+- Aparência de personagens.
+- Roupas.
+- Cores.
+- Cenários.
+- Objetos.
+- Identidade visual.
+- Estilo artístico.
+
+Crie uma área chamada "Character & Style Reference".
+
+Ela deverá armazenar referências visuais para serem reutilizadas nas cenas seguintes.
+
+---
+
+# 6. AVATAR STUDIO — ESTÚDIO DE AVATARES
+
+Crie uma área completa para geração de vídeos com apresentadores virtuais.
+
+## 6.1 Avatares disponíveis
+
+Apresente uma galeria inicial de avatares demonstrativos, com variedade de:
+
+- Idades adultas.
+- Aparências.
+- Estilos profissionais.
+- Roupas.
+- Ambientes.
+- Idiomas.
+- Apresentadores corporativos.
+- Criadores de conteúdo.
+- Professores.
+- Apresentadores de notícias.
+
+Utilize avatares originais ou devidamente licenciados.
+
+Cada avatar deve ter:
+
+- Nome.
+- Imagem de apresentação.
+- Idiomas disponíveis.
+- Estilo de apresentação.
+- Voz compatível.
+- Pré-visualização.
+
+## 6.2 Criar avatar personalizado
+
+Crie um botão "Criar meu avatar".
+
+O usuário poderá:
+
+1. Enviar uma fotografia.
+2. Enviar um conjunto de imagens, quando suportado.
+3. Enviar um vídeo de referência, quando suportado.
+4. Escolher um nome.
+5. Selecionar características.
+6. Escolher uma voz.
+7. Visualizar o resultado.
+8. Salvar o avatar na biblioteca pessoal.
+
+A experiência deverá explicar os requisitos de imagem e vídeo.
+
+A criação de avatares realistas deverá depender de um serviço integrado que ofereça essa capacidade.
+
+Implemente consentimento explícito e verificação de autorização para utilizar imagens e vozes de pessoas reais.
+
+Não permita clonagem não autorizada ou personificação enganosa.
+
+## 6.3 Geração de vídeo com avatar
+
+Permita:
+
+- Digitar um roteiro.
+- Enviar áudio.
+- Selecionar voz.
+- Selecionar idioma.
+- Selecionar avatar.
+- Escolher cenário.
+- Escolher enquadramento.
+- Configurar legendas.
+- Gerar vídeo.
+- Visualizar resultado.
+
+Inclua sincronização labial quando suportada pelo serviço.
+
+---
+
+# 7. VOICE STUDIO — ESTÚDIO DE VOZES
+
+Crie uma biblioteca de aproximadamente 70 opções de vozes.
+
+A biblioteca deverá possuir uma interface organizada e filtros.
+
+## 7.1 Categorias de voz
+
+- Masculinas.
+- Femininas.
+- Jovens adultas.
+- Maduras.
+- Narradores.
+- Comerciais.
+- Institucionais.
+- Educacionais.
+- Cinematográficas.
+- Conversacionais.
+- Documentais.
+- Energéticas.
+- Calmas.
+- Emocionais.
+
+## 7.2 Informações de cada voz
+
+Cada voz deverá apresentar:
+
+- Nome.
+- Idioma.
+- Sotaque.
+- Características.
+- Categoria.
+- Botão de reprodução de amostra.
+- Velocidade.
+- Tom.
+- Estabilidade, quando suportada.
+- Estilo emocional.
+
+Não crie 70 nomes falsamente associados a vozes inexistentes.
+
+Inicialmente, implemente uma biblioteca de demonstração e conecte as vozes reais por meio dos provedores de áudio.
+
+## 7.3 Idiomas
+
+A plataforma deve oferecer suporte a:
+
+1. Português brasileiro.
+2. Inglês.
+3. Espanhol.
+4. Francês.
+5. Alemão.
+6. Italiano.
+7. Chinês mandarim.
+8. Japonês.
+9. Coreano.
+10. Árabe.
+
+## 7.4 Minha voz
+
+Crie uma seção chamada "Minha Voz".
+
+O usuário poderá:
+
+- Enviar gravações.
+- Gravar diretamente pelo navegador.
+- Visualizar arquivos enviados.
+- Organizar suas gravações.
+- Criar uma voz personalizada por serviço compatível.
+- Testar a voz.
+- Gerenciar suas vozes.
+- Excluir suas gravações.
+
+A clonagem deverá exigir consentimento e comprovação de autorização.
+
+## 7.5 Controles de narração
+
+Disponibilize:
+
+- Velocidade.
+- Tom.
+- Pausas.
+- Pronúncia.
+- Emoção.
+- Intensidade.
+- Ênfase.
+- Divisão por parágrafos.
+- Sincronização com cenas.
+
+---
+
+# 8. PROFESSIONAL VIDEO EDITOR — EDITOR PROFISSIONAL
+
+Este módulo é fundamental.
+
+Não quero que o aplicativo apenas gere vídeos e permita baixá-los.
+
+O usuário precisa conseguir abrir qualquer projeto compatível em um editor manual completo.
+
+A referência de experiência é uma combinação de CapCut Pro, Premiere Pro e After Effects.
+
+## 8.1 Interface do editor
+
+Desenvolva uma interface profissional com:
+
+ÁREA SUPERIOR:
+- Nome do projeto.
+- Salvar.
+- Desfazer.
+- Refazer.
+- Exportar.
+- Configurações.
+
+ÁREA CENTRAL:
+- Preview do vídeo.
+- Controles de reprodução.
+- Controle de zoom.
+- Resolução de visualização.
+- Tela cheia.
+
+PAINEL ESQUERDO:
+- Mídias.
+- Áudios.
+- Textos.
+- Elementos.
+- Efeitos.
+- Transições.
+- Legendas.
+- Templates.
+
+PAINEL DIREITO:
+- Propriedades do elemento selecionado.
+- Transformação.
+- Posição.
+- Escala.
+- Rotação.
+- Opacidade.
+- Cor.
+- Tipografia.
+- Animações.
+- Efeitos.
+
+PARTE INFERIOR:
+Timeline profissional com múltiplas trilhas.
+
+## 8.2 Timeline
+
+Implemente:
+
+- Múltiplas trilhas de vídeo.
+- Múltiplas trilhas de áudio.
+- Trilhas de texto.
+- Trilhas de imagens.
+- Elementos gráficos.
+- Camadas.
+- Cortar.
+- Dividir.
+- Duplicar.
+- Mover.
+- Redimensionar.
+- Arrastar e soltar.
+- Ajustar duração.
+- Snap.
+- Zoom da timeline.
+- Keyframes.
+- Agrupamento.
+- Bloqueio de trilhas.
+- Ocultar trilhas.
+- Controle de volume.
+- Fade in e fade out.
+
+## 8.3 Ferramentas de vídeo
+
+Implemente:
+
+- Crop.
+- Trim.
+- Split.
+- Resize.
+- Speed Control.
+- Reverse.
+- Freeze Frame.
+- Stabilization, se houver integração.
+- Color Correction.
+- Color Grading.
+- Brightness.
+- Contrast.
+- Saturation.
+- Exposure.
+- Temperature.
+- Tint.
+- Sharpen.
+- Blur.
+- Vignette.
+- Chroma Key.
+- Background Removal.
+- Masking.
+- Picture in Picture.
+
+## 8.4 Textos e legendas
+
+Disponibilize:
+
+- Textos comuns.
+- Títulos.
+- Subtítulos.
+- Legendas.
+- Legendas automáticas.
+- Legendas traduzidas.
+- Kinetic Typography.
+- Animações tipográficas.
+- Presets.
+- Fontes.
+- Contorno.
+- Sombra.
+- Gradientes.
+- Fundo de texto.
+
+O usuário deve poder editar cada palavra e ajustar o tempo de exibição.
+
+## 8.5 Transições
+
+Crie uma biblioteca com:
+
+- Fade.
+- Dissolve.
+- Wipe.
+- Zoom.
+- Blur.
+- Glitch.
+- Spin.
+- Slide.
+- Push.
+- Flash.
+- Morph, quando suportado.
+- Transições cinematográficas.
+
+## 8.6 Áudio
+
+Implemente:
+
+- Importação de áudio.
+- Cortes.
+- Volume.
+- Equalização, se disponível.
+- Fade in.
+- Fade out.
+- Redução de ruído, se integrada.
+- Sincronização.
+- Separação de áudio e vídeo.
+- Trilhas simultâneas.
+- Música de fundo.
+- Efeitos sonoros.
+
+## 8.7 Edição não destrutiva
+
+As alterações devem preservar os arquivos originais.
+
+Implemente histórico de alterações, salvamento automático e recuperação de projetos.
+
+A edição deve permitir continuar trabalhando no projeto mesmo após sair do aplicativo.
+
+---
+
+# 9. AI ASSISTANT — ASSISTENTE INTELIGENTE DE PRODUÇÃO
+
+Crie um assistente de IA integrado ao aplicativo.
+
+Ele deverá funcionar como um diretor criativo, roteirista, editor e produtor audiovisual.
+
+O usuário poderá conversar com ele.
+
+Exemplos:
+
+"Crie um anúncio para uma empresa de tecnologia."
+
+"Transforme este roteiro em um vídeo de animação."
+
+"Deixe este vídeo mais dinâmico."
+
+"Crie uma abertura profissional."
+
+"Adicione cortes a cada mudança de assunto."
+
+"Encontre os melhores momentos deste vídeo."
+
+"Crie legendas modernas."
+
+"Melhore a narrativa."
+
+"Adapte o vídeo para TikTok."
+
+O assistente deverá analisar o projeto e sugerir alterações.
+
+Quando possível, deverá executar as alterações diretamente no projeto.
+
+Não deve apenas responder em texto quando houver ferramentas de edição disponíveis.
+
+Implemente uma arquitetura de ferramentas para que o assistente possa:
+
+- Criar cenas.
+- Editar textos.
+- Adicionar elementos.
+- Modificar duração.
+- Criar legendas.
+- Adicionar áudio.
+- Sugerir transições.
+- Organizar timeline.
+- Gerar roteiros.
+- Adaptar formatos.
+- Melhorar a composição.
+
+Antes de realizar mudanças grandes, permita visualizar e confirmar as alterações.
+
+---
+
+# 10. BIBLIOTECA DE ELEMENTOS E RECURSOS
+
+Crie uma biblioteca criativa organizada por categorias.
+
+## Categorias:
+
+1. Templates.
+2. Vídeos.
+3. Imagens.
+4. Áudios.
+5. Músicas.
+6. Efeitos sonoros.
+7. Ícones.
+8. Ilustrações.
+9. Formas.
+10. Elementos 3D.
+11. Texturas.
+12. Fundos.
+13. Fontes.
+14. Stickers.
+15. Transições.
+16. Efeitos visuais.
+17. Animações.
+18. Overlays.
+19. Mockups.
+20. Elementos de interface.
+
+Implemente pesquisa, filtros, favoritos, pré-visualização e importação de arquivos.
+
+Crie uma biblioteca de elementos iniciais de demonstração, mas organize a arquitetura para permitir adicionar novos assets.
+
+Utilize apenas elementos próprios, de domínio público ou licenciados.
+
+---
+
+# 11. TEMPLATE STUDIO
+
+Crie uma seção de modelos prontos.
+
+Categorias:
+
+- Reels.
+- TikTok.
+- YouTube Shorts.
+- Vídeos institucionais.
+- Publicidade.
+- Marketing.
+- Educação.
+- Notícias.
+- Podcasts.
+- Apresentações.
+- Vídeos motivacionais.
+- Conteúdo financeiro.
+- Conteúdo empresarial.
+- Vídeos animados.
+- Explicativos.
+- Cinematográficos.
+
+Cada template deve ter:
+
+- Miniatura.
+- Nome.
+- Categoria.
+- Duração.
+- Proporção.
+- Estilo.
+- Pré-visualização.
+- Botão "Usar template".
+
+Ao selecionar, criar um novo projeto baseado na estrutura do template.
+
+---
+
+# 12. SISTEMA DE EXPORTAÇÃO
+
+Crie um sistema de exportação profissional.
+
+Formatos:
+
+- MP4.
+- WebM, se suportado.
+- Outros formatos tecnicamente compatíveis.
+
+Configurações:
+
+- 720p.
+- 1080p.
+- 1440p.
+- 4K, quando suportado.
+- 24 FPS.
+- 25 FPS.
+- 30 FPS.
+- 50 FPS.
+- 60 FPS.
+
+Não prometa exportação em uma resolução ou taxa de quadros que o projeto ou os modelos não suportem.
+
+Permita escolher:
+
+- Proporção.
+- Codec.
+- Qualidade.
+- Taxa de bits.
+- Áudio.
+- Nome do arquivo.
+
+Implemente uma tela de progresso com:
+
+- Percentual.
+- Etapa atual.
+- Tempo estimado, se disponível.
+- Opção de cancelar.
+- Notificação quando terminar.
+
+O arquivo final deve ser realmente produzido e disponibilizado para download.
+
+---
+
+# 13. SISTEMA MULTILÍNGUE
+
+O aplicativo deverá suportar dez idiomas:
+
+- Português brasileiro.
+- Inglês.
+- Espanhol.
+- Francês.
+- Alemão.
+- Italiano.
+- Chinês.
+- Japonês.
+- Coreano.
+- Árabe.
+
+Crie um seletor de idioma acessível no cabeçalho.
+
+Implemente internacionalização real.
+
+Não basta traduzir a página inicial.
+
+Todos os componentes, menus, botões, mensagens de erro, configurações, notificações e textos do aplicativo deverão utilizar o sistema de tradução.
+
+Para árabe, implemente suporte a RTL (Right-to-Left).
+
+O idioma poderá ser escolhido durante o onboarding e alterado posteriormente.
+
+---
+
+# 14. GERENCIAMENTO DE PROJETOS
+
+Crie uma área de projetos.
+
+Cada projeto deverá armazenar:
+
+- Nome.
+- Data de criação.
+- Última edição.
+- Miniatura.
+- Duração.
+- Proporção.
+- Status.
+- Arquivos relacionados.
+- Configurações.
+- Histórico.
+
+Status:
+
+- Em andamento.
+- Gerando.
+- Concluído.
+- Com erro.
+- Arquivado.
+
+Permita:
+
+- Abrir.
+- Renomear.
+- Duplicar.
+- Excluir.
+- Arquivar.
+- Exportar.
+- Compartilhar, quando implementado.
+
+O usuário deve conseguir continuar um projeto de onde parou.
+
+---
+
+# 15. ARQUITETURA TÉCNICA
+
+Desenvolva o aplicativo utilizando uma arquitetura moderna, organizada e escalável.
+
+## Frontend
+
+Preferencialmente:
+
+- React.
+- TypeScript.
+- Vite.
+- Tailwind CSS.
+- Componentes reutilizáveis.
+- Lucide Icons.
+- Gerenciamento de estado organizado.
+
+Utilize bibliotecas apropriadas para:
+
+- Timeline.
+- Drag and drop.
+- Animações.
+- Reprodução de mídia.
+- Manipulação de arquivos.
+- Formulários.
+- Internacionalização.
+
+## Backend
+
+Utilize uma arquitetura de backend preparada para:
+
+- Autenticação.
+- Gerenciamento de usuários.
+- Projetos.
+- Armazenamento.
+- Processamento audiovisual.
+- Integrações com APIs.
+- Filas de geração.
+- Controle de custos.
+- Créditos.
+- Logs.
+- Monitoramento.
+
+Considere Firebase ou Supabase para autenticação e persistência, avaliando a melhor alternativa.
+
+Utilize armazenamento de objetos para arquivos de mídia.
+
+## Processamento audiovisual
+
+Utilize FFmpeg ou soluções compatíveis para processamento e composição de vídeos.
+
+Considere Remotion para composições programáticas, quando adequado.
+
+A timeline deverá armazenar uma representação estruturada do projeto, permitindo reconstruir o vídeo durante a exportação.
+
+## Integrações de IA
+
+Crie uma camada independente de provedores.
+
+Exemplos:
+
+- Google Gemini.
+- Google Veo.
+- Serviços de geração de vídeo.
+- Serviços de voz.
+- Serviços de avatar.
+- Serviços de transcrição.
+- Serviços de geração de imagem.
+
+Cada integração deverá ter:
+
+- Configuração.
+- Autenticação.
+- Validação.
+- Tratamento de erros.
+- Controle de custos.
+- Timeout.
+- Registro de execução.
+- Status.
+
+Não coloque chaves de API diretamente no frontend.
+
+Utilize variáveis de ambiente e endpoints seguros no backend.
+
+Nunca exponha credenciais ao navegador.
+
+---
+
+# 16. SISTEMA DE CRÉDITOS E CUSTOS
+
+Prepare um sistema interno de créditos.
+
+Cada recurso poderá consumir uma quantidade diferente de créditos, conforme o custo real do provedor.
+
+Exemplos de categorias:
+
+- Geração de vídeo.
+- Geração de imagem.
+- Narração.
+- Avatar.
+- Transcrição.
+- Remoção de fundo.
+- Exportação.
+
+Implemente:
+
+- Saldo.
+- Histórico.
+- Estimativa antes da geração.
+- Registro de consumo.
+- Controle de falhas.
+- Estorno de operações não concluídas, quando aplicável.
+
+Não simule transações financeiras reais.
+
+Deixe o sistema preparado para planos e pagamentos futuros.
+
+---
+
+# 17. AUTENTICAÇÃO E PERFIL
+
+Crie:
+
+- Tela de cadastro.
+- Login.
+- Recuperação de senha.
+- Perfil.
+- Preferências.
+- Idioma.
+- Histórico.
+- Biblioteca pessoal.
+- Vozes pessoais.
+- Avatares pessoais.
+- Projetos.
+
+A arquitetura deverá suportar múltiplos usuários com isolamento de dados.
+
+Um usuário nunca poderá acessar projetos ou arquivos privados de outro.
+
+---
+
+# 18. RESPONSIVIDADE E ACESSIBILIDADE
+
+O sistema deve funcionar em:
+
+- Computadores.
+- Notebooks.
+- Tablets.
+- Smartphones.
+
+O editor profissional deverá priorizar desktop, mas oferecer uma experiência adaptada em dispositivos menores.
+
+Implemente:
+
+- Navegação responsiva.
+- Contraste adequado.
+- Navegação por teclado.
+- Estados de foco.
+- Rótulos acessíveis.
+- Botões com áreas de toque adequadas.
+
+Não simplesmente reduzir a interface desktop para caber no celular.
+
+---
+
+# 19. DESEMPENHO E ESTABILIDADE
+
+O aplicativo deverá ser otimizado para não travar durante operações pesadas.
+
+Requisitos:
+
+- Lazy loading.
+- Carregamento progressivo.
+- Componentes modulares.
+- Otimização de imagens.
+- Paginação.
+- Cache adequado.
+- Processamento assíncrono.
+- Filas de tarefas.
+- Recuperação de erros.
+- Salvamento automático.
+- Feedback visual.
+
+Não tente processar grandes vídeos inteiramente na interface principal do navegador.
+
+Utilize serviços de backend e processamento apropriado.
+
+---
+
+# 20. ESTRUTURA DAS TELAS
+
+Crie as seguintes páginas:
+
+1. Login.
+2. Cadastro.
+3. Onboarding.
+4. Dashboard.
+5. Novo projeto.
+6. Gerador de vídeos.
+7. Animation Studio.
+8. Avatar Studio.
+9. Voice Studio.
+10. Professional Editor.
+11. Biblioteca de mídia.
+12. Templates.
+13. Projetos.
+14. Histórico.
+15. Configurações.
+16. Perfil.
+17. Créditos.
+18. Ajuda.
+
+Todas deverão possuir navegação funcional.
+
+Não crie links que levem a páginas inexistentes.
+
+---
+
+# 21. PRIMEIRO FLUXO COMPLETO DE PRODUÇÃO
+
+Este é um requisito especialmente importante.
+
+Implemente um fluxo funcional de ponta a ponta:
+
+ETAPA 1 — O usuário entra no dashboard.
+
+ETAPA 2 — Seleciona "Criar vídeo".
+
+ETAPA 3 — Escolhe "Texto para vídeo".
+
+ETAPA 4 — Digita uma descrição.
+
+ETAPA 5 — Escolhe um estilo visual.
+
+ETAPA 6 — Configura duração, proporção e resolução.
+
+ETAPA 7 — Escolhe narração ou deixa sem áudio.
+
+ETAPA 8 — A IA interpreta a solicitação.
+
+ETAPA 9 — O sistema gera um roteiro dividido em cenas.
+
+ETAPA 10 — O usuário visualiza e edita o roteiro.
+
+ETAPA 11 — O sistema solicita a geração audiovisual ao provedor configurado.
+
+ETAPA 12 — A geração é acompanhada por uma tela de progresso.
+
+ETAPA 13 — O vídeo gerado é adicionado ao projeto.
+
+ETAPA 14 — O usuário abre o editor profissional.
+
+ETAPA 15 — Ajusta textos, cortes, áudio, transições e elementos.
+
+ETAPA 16 — Exporta o vídeo final.
+
+Este fluxo deve funcionar de verdade com pelo menos uma integração de geração disponível.
+
+Se não houver chave de API configurada, apresentar uma demonstração claramente identificada como demonstração, com opção de configurar a integração.
+
+---
+
+# 22. REQUISITOS DE IMPLEMENTAÇÃO
+
+Não quero que você apenas descreva como construir o aplicativo.
+
+QUERO QUE VOCÊ CONSTRUA.
+
+Siga estas instruções:
+
+1. Primeiro, analise o ambiente de desenvolvimento disponível no Google AI Studio.
+
+2. Identifique a estrutura inicial do projeto.
+
+3. Preserve funcionalidades já existentes que estejam corretas.
+
+4. Organize a arquitetura antes de implementar módulos grandes.
+
+5. Crie uma interface consistente.
+
+6. Implemente os componentes reutilizáveis.
+
+7. Implemente a navegação.
+
+8. Conecte os estados e as ações dos componentes.
+
+9. Implemente o armazenamento.
+
+10. Prepare as integrações.
+
+11. Construa o primeiro fluxo de geração funcional.
+
+12. Teste os principais caminhos de utilização.
+
+13. Corrija erros de compilação e execução.
+
+14. Verifique a responsividade.
+
+15. Revise a experiência de usuário.
+
+Não entregue arquivos incompletos.
+
+Não deixe funções importantes apenas com comentários como "TODO".
+
+Não utilize botões decorativos sem ações.
+
+Não invente resultados de geração.
+
+Não apresente arquivos fictícios como se tivessem sido produzidos.
+
+Se uma integração exigir uma chave de API, crie a estrutura necessária e informe exatamente como configurá-la.
+
+Se uma funcionalidade não puder ser implementada com os serviços disponíveis, desenvolva a interface e a arquitetura de integração, identificando claramente a limitação.
+
+---
+
+# 23. PRIORIDADE DE DESENVOLVIMENTO
+
+Não tente construir tudo de maneira superficial em uma única etapa.
+
+Desenvolva progressivamente, preservando a qualidade.
+
+## FASE 1 — FUNDAÇÃO
+
+- Identidade visual.
+- Layout principal.
+- Dashboard.
+- Menu.
+- Navegação.
+- Internacionalização.
+- Autenticação.
+- Gerenciamento de projetos.
+- Estrutura de armazenamento.
+
+## FASE 2 — GERAÇÃO DE VÍDEOS
+
+- Texto para vídeo.
+- Imagem para vídeo.
+- Roteiro.
+- Storyboard.
+- Configurações.
+- Integração com primeiro modelo.
+- Histórico de geração.
+
+## FASE 3 — AVATARES E VOZES
+
+- Galeria de avatares.
+- Upload de imagens.
+- Criação de avatar.
+- Biblioteca de vozes.
+- Gravação de áudio.
+- Narração.
+- Integração com provedores.
+
+## FASE 4 — EDITOR PROFISSIONAL
+
+- Preview.
+- Timeline.
+- Múltiplas trilhas.
+- Textos.
+- Áudios.
+- Cortes.
+- Transições.
+- Efeitos.
+- Keyframes.
+- Exportação.
+
+## FASE 5 — ANIMATION STUDIO
+
+- Motion graphics.
+- Animações 2D.
+- Anime.
+- Roblox.
+- Animações 3D.
+- Templates.
+- Elementos animados.
+
+## FASE 6 — RECURSOS AVANÇADOS
+
+- Assistente inteligente.
+- Automação.
+- Integrações adicionais.
+- Modelos de IA adicionais.
+- Otimização.
+- Sistema de créditos.
+- Recursos colaborativos.
+
+Cada fase deverá resultar em funcionalidades utilizáveis.
+
+---
+
+# 24. PADRÃO DE QUALIDADE VISUAL
+
+Quero atenção especial aos seguintes detalhes:
+
+- Espaçamentos consistentes.
+- Hierarquia tipográfica.
+- Bordas discretas.
+- Ícones profissionais.
+- Animações suaves.
+- Transições de página.
+- Estados de hover.
+- Feedback de interação.
+- Cards bem construídos.
+- Botões com hierarquia visual.
+- Campos de entrada elegantes.
+- Modais bem organizados.
+- Pré-visualizações de mídia.
+- Skeleton loading.
+- Empty states.
+- Mensagens de sucesso e erro.
+
+Evite:
+
+- Interfaces genéricas.
+- Cards excessivamente arredondados.
+- Excesso de gradientes.
+- Elementos desalinhados.
+- Botões sem função.
+- Emojis como substitutos de ícones profissionais.
+- Textos genéricos.
+- Páginas vazias.
+- Informações fictícias apresentadas como reais.
+
+O aplicativo deve parecer um produto comercial pronto para competir no mercado.
+
+---
+
+# 25. RESULTADO FINAL ESPERADO
+
+Ao final, quero ter uma plataforma de produção audiovisual com IA, com identidade visual própria e capacidade de expansão.
+
+O produto deverá permitir:
+
+- Criar vídeos a partir de texto.
+- Criar vídeos a partir de imagens.
+- Gerar animações.
+- Criar motion graphics.
+- Produzir vídeos com avatares.
+- Criar avatares personalizados.
+- Gerar narrações.
+- Utilizar vozes disponíveis.
+- Gravar e gerenciar a própria voz.
+- Criar legendas.
+- Editar manualmente.
+- Utilizar timeline profissional.
+- Aplicar efeitos.
+- Utilizar transições.
+- Importar arquivos.
+- Gerenciar projetos.
+- Exportar vídeos.
+- Trabalhar em dez idiomas.
+
+A plataforma deverá ser construída com uma arquitetura modular para que novos modelos, ferramentas e funcionalidades possam ser adicionados sem precisar reconstruir todo o sistema.
+
+## INSTRUÇÃO FINAL
+
+Comece analisando o ambiente e desenvolvendo a primeira versão real do produto.
+
+Não responda apenas com um plano de desenvolvimento.
+
+Não pare na criação do dashboard.
+
+Não entregue apenas uma interface visual.
+
+Implemente o máximo possível das funcionalidades da primeira fase, estabeleça a arquitetura necessária para as próximas fases e deixe o aplicativo executável.
+
+Ao terminar, apresente:
+
+1. O que foi efetivamente implementado.
+2. Quais funcionalidades estão funcionando.
+3. Quais integrações estão conectadas.
+4. Quais recursos ainda dependem de APIs ou credenciais.
+5. Como executar e testar o aplicativo.
+6. Quais serão as próximas etapas.
+
+PRINCÍPIO CENTRAL DO PRODUTO:
+
+"Transformar qualquer ideia em uma produção audiovisual profissional, reunindo inteligência artificial, criatividade e controle total de edição em uma única plataforma."
+
+Construa com qualidade de produto comercial, experiência de usuário excepcional, arquitetura escalável e atenção rigorosa aos detalhes.

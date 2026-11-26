@@ -1,0 +1,1194 @@
+ORDEM CRÍTICA DE ENGENHARIA — RECONSTRUÇÃO DOS MOTORES AUDIOVISUAIS DO AI VIDEO STUDIO
+Você está desenvolvendo uma plataforma de criação audiovisual com inteligência artificial. Entretanto, a implementação atual apresenta problemas fundamentais que precisam ser resolvidos antes de qualquer expansão.
+O aplicativo possui interfaces para avatares, geração de vídeos, edição e biblioteca de mídias, mas a maior parte dessas funcionalidades não executa operações reais.
+O problema é estrutural, não estético.
+Quero que você pare de criar novas interfaces superficiais e passe a implementar os sistemas que realmente produzem os resultados audiovisuais.
+1. AUDITORIA OBRIGATÓRIA
+Antes de alterar o código, faça uma auditoria completa da implementação atual.
+Identifique:
+Quais ferramentas são realmente funcionais.
+Quais são apenas componentes visuais.
+Quais utilizam dados estáticos.
+Quais possuem APIs conectadas.
+Quais possuem funções simuladas.
+Quais retornam sempre as mesmas mídias.
+Quais operações não chegam ao backend.
+Quais operações não produzem arquivos reais.
+Procure especificamente por imagens hardcoded, URLs fixas, arquivos de demonstração, respostas mockadas, funções com resultados predeterminados e fallbacks que substituem resultados reais.
+Crie um relatório técnico dos problemas encontrados.
+Não esconda funcionalidades incompletas.
+2. RECONSTRUIR O AVATAR STUDIO
+O Avatar Studio atual é insuficiente.
+Mostrar uma fotografia de uma pessoa não significa criar um avatar funcional.
+Quero um sistema de produção de vídeos com avatares falantes.
+2.1 Galeria de avatares
+Crie uma galeria com avatares originais e devidamente licenciados.
+Cada avatar deverá possuir:
+Fotografia ou representação visual.
+Nome.
+Idiomas.
+Vozes compatíveis.
+Estilo de apresentação.
+Botão de visualização.
+Opção de selecionar.
+A galeria deverá permitir filtrar e pesquisar avatares.
+2.2 Criar meu próprio avatar
+Crie um processo funcional:
+Upload de fotografia.
+Validação da imagem.
+Pré-visualização.
+Nome do avatar.
+Seleção de voz.
+Seleção de idioma.
+Configuração de apresentação.
+Geração do avatar por provedor compatível.
+Teste de fala.
+Salvamento na biblioteca pessoal.
+Não considere o upload da fotografia como conclusão da criação.
+O avatar precisa ser processado por uma tecnologia capaz de gerar vídeo ou animação.
+2.3 Fazer o avatar falar
+Implemente um fluxo de produção real:
+FOTOGRAFIA OU AVATAR
++
+ROTEIRO
++
+MOTOR DE VOZ
++
+MOTOR DE LIP-SYNC
++
+ANIMAÇÃO
+VÍDEO DE AVATAR FALANTE.
+O usuário deverá escrever um texto, selecionar uma voz e gerar um vídeo no qual o avatar realmente pronuncie as palavras.
+Implemente integração com provedores especializados, como HeyGen ou D-ID, conforme disponibilidade de API e permissões.
+Para áudio, prepare integrações com ElevenLabs e serviços de voz compatíveis.
+Não invente endpoints.
+Consulte a documentação oficial dos provedores e implemente somente os métodos realmente disponíveis.
+2.4 Movimentos e expressões
+Quando suportados pelo provedor, inclua:
+Sincronização labial.
+Movimento de cabeça.
+Expressões faciais.
+Piscadas.
+Movimento corporal.
+Gestos.
+Expressões emocionais.
+Permita selecionar diferentes estilos de apresentação.
+2.5 Resultado
+O resultado deve ser um vídeo real, com áudio e movimento, e não uma fotografia exibida em um player.
+O arquivo deverá ser armazenado e disponibilizado para reprodução e download.
+3. RECONSTRUIR O SISTEMA DE VOZ
+Crie um mecanismo real de geração de voz.
+Implemente:
+Text-to-Speech.
+Upload de áudio.
+Gravação pelo navegador.
+Reprodução de amostras.
+Seleção de idioma.
+Seleção de voz.
+Ajuste de velocidade.
+Ajuste de tom, quando suportado.
+Pausas.
+Pronúncia.
+Geração de arquivos de áudio.
+Crie a biblioteca de vozes com aproximadamente 70 opções, utilizando vozes efetivamente disponíveis nos provedores conectados.
+Não preencha a biblioteca com 70 nomes fictícios.
+Cada voz deverá possuir uma amostra de áudio real.
+4. RECONSTRUIR O MOTOR DE GERAÇÃO DE VÍDEOS
+A geração precisa ser independente da biblioteca de demonstração.
+Cada solicitação deverá produzir resultados próprios.
+Implemente:
+Texto para vídeo.
+Imagem para vídeo.
+Vídeo para vídeo.
+Geração por cenas.
+Geração de animações.
+Geração de vídeos cinematográficos.
+Geração de motion graphics.
+Prepare integração real com modelos de vídeo disponíveis, incluindo Google Veo e outros provedores compatíveis.
+Cada solicitação deverá enviar o prompt correto ao provedor.
+Não reutilize a mesma mídia para solicitações diferentes.
+5. SISTEMA DE CENAS
+Crie uma estrutura de produção baseada em cenas independentes.
+Cada cena deverá conter:
+ID exclusivo.
+Prompt.
+Descrição.
+Referências.
+Modelo utilizado.
+Arquivo de mídia.
+Duração.
+Status.
+Data de geração.
+Configurações.
+Cada cena deverá ter seu próprio resultado audiovisual.
+Permita regenerar individualmente uma cena sem modificar as outras.
+Implemente consistência visual entre cenas sem repetir a mesma composição.
+6. SISTEMA DE ARMAZENAMENTO
+Corrija o armazenamento de mídias.
+Utilize armazenamento apropriado para:
+Imagens.
+Vídeos.
+Áudios.
+Avatares.
+Projetos.
+Arquivos exportados.
+Cada mídia deverá possuir um registro próprio.
+Implemente:
+Upload.
+Download.
+Visualização.
+Exclusão.
+Organização.
+Validação de arquivos.
+Controle de permissões.
+Não utilize uma URL fixa como resultado de todas as gerações.
+Não utilize um arquivo de demonstração como se fosse o resultado de uma geração concluída.
+7. EDITOR PROFISSIONAL
+O editor deverá receber os arquivos efetivamente gerados.
+Um vídeo de avatar deverá entrar na timeline com seu áudio sincronizado.
+Um vídeo gerado por IA deverá entrar como clipe de vídeo.
+Uma narração deverá entrar como clipe de áudio.
+Textos deverão ser elementos editáveis.
+Imagens deverão ser elementos independentes.
+Implemente uma composição real com preview sincronizado e exportação.
+Considere Remotion e FFmpeg para composição
+I want to use Google Drive in this app.# PROMPT MESTRE — ALFONSIO AI
+Auditoria, reconstrução e implementação completa de uma plataforma profissional de criação de vídeos com inteligência artificial
+Assuma o papel de uma equipe sênior de engenharia de software, composta por:
+Arquiteto de software especializado em SaaS.
+Engenheiro Full Stack.
+Engenheiro de IA generativa.
+Especialista em geração de vídeos e imagens.
+Especialista em síntese de voz e clonagem de voz.
+Especialista em avatares digitais e sincronização labial.
+Engenheiro de processamento audiovisual com FFmpeg.
+Especialista em UX/UI e design de produtos profissionais.
+Sua missão é transformar o Alfonsio AI em uma plataforma REAL, funcional, estável e profissional de criação, geração e edição de vídeos com inteligência artificial.
+Não quero apenas uma demonstração visual, protótipo ou interface com botões decorativos. Quero um aplicativo que execute efetivamente as operações anunciadas.
+1. REGRA FUNDAMENTAL: NÃO SIMULE FUNCIONALIDADES
+Antes de alterar qualquer código, faça uma auditoria completa do projeto existente.
+Identifique:
+Funcionalidades que realmente funcionam.
+Funcionalidades parcialmente implementadas.
+Funcionalidades que são apenas interfaces visuais.
+Dados fictícios e mídias demonstrativas.
+Respostas simuladas.
+Imagens estáticas utilizadas indevidamente como vídeos.
+Botões sem funções.
+Integrações com APIs inexistentes ou incorretas.
+Problemas de arquitetura, armazenamento e processamento.
+Erros de frontend e backend.
+ATENÇÃO:
+O projeto já possui uma estrutura que deve ser aproveitada sempre que possível. Não apague tudo e não reconstrua desnecessariamente aquilo que já funciona.
+Preserve os recursos existentes, os projetos, o sistema de créditos, a identidade visual, os componentes úteis e as funcionalidades corretamente implementadas.
+Corrija os problemas diretamente na arquitetura atual.
+É proibido:
+Simular uma geração de vídeo exibindo uma imagem com zoom.
+Reutilizar a mesma mídia para prompts diferentes.
+Mostrar um avatar estático como se estivesse falando.
+Exibir uma geração concluída quando ela falhou.
+Criar botões sem ações reais.
+Inventar resultados de APIs.
+Usar dados demonstrativos como resultados reais.
+Apresentar uma integração fictícia como concluída.
+Se uma funcionalidade depender de uma API externa, implemente a integração verdadeira ou apresente claramente que ela precisa ser configurada.
+2. ARQUITETURA E ESTRUTURA DO APLICATIVO
+Organize o projeto para funcionar como um SaaS profissional.
+Verifique e implemente:
+Frontend responsivo.
+Backend funcional.
+API própria para comunicação entre os módulos.
+Banco de dados persistente.
+Sistema de autenticação.
+Gerenciamento de usuários.
+Armazenamento de arquivos.
+Processamento assíncrono de tarefas.
+Fila de geração de vídeos.
+Monitoramento de tarefas.
+Sistema de créditos.
+Histórico de operações.
+Tratamento de erros.
+Logs técnicos.
+Segurança das credenciais.
+Controle de permissões.
+Recuperação de falhas.
+Sistema de exportação.
+Não exponha chaves de API no frontend.
+Todas as credenciais devem ficar em variáveis de ambiente no backend.
+Crie um arquivo .env.example com todas as variáveis necessárias, sem incluir chaves reais.
+Utilize adaptadores de provedores para que seja possível trocar os serviços de IA sem reconstruir todo o aplicativo.
+3. MOTOR DE GERAÇÃO DE VÍDEOS — PRIORIDADE MÁXIMA
+Este é um dos módulos mais importantes.
+O Alfonsio AI deve conseguir gerar vídeos a partir de:
+Texto.
+Prompt detalhado.
+Imagem.
+Imagem + texto.
+Roteiro completo.
+Sequência de cenas.
+Imagem de referência.
+Vídeo de referência, quando o provedor suportar.
+Geração real
+Implemente integrações com modelos reais de geração audiovisual.
+Avalie:
+Google Veo.
+Outros provedores de geração de vídeo com API oficial e disponibilidade comprovada.
+Não presuma que um modelo está disponível apenas porque seu nome aparece no código. Confira a documentação, o endpoint, a autenticação, os parâmetros e o formato da resposta.
+A integração deve permitir:
+Texto para vídeo.
+Imagem para vídeo.
+Geração de cenas independentes.
+Movimentos de câmera.
+Movimento de personagens.
+Movimento de objetos.
+Variações de cenas.
+Controle de duração, dentro dos limites do provedor.
+Formatos 16:9, 9:16 e 1:1, quando suportados.
+Diferentes resoluções, quando suportadas.
+Controle de qualidade.
+Geração de áudio nativo, quando disponível.
+Download do resultado.
+Geração por cenas
+O sistema deve dividir roteiros em cenas coerentes.
+Cada cena deve ter:
+Identificador único.
+Prompt próprio.
+Descrição visual.
+Personagens.
+Ambiente.
+Movimento.
+Enquadramento.
+Iluminação.
+Duração solicitada.
+Arquivo audiovisual próprio.
+Status de geração.
+Não reutilize automaticamente a mesma imagem ou vídeo em cenas diferentes.
+A continuidade visual deve ser mantida por meio de referências e parâmetros compatíveis com o provedor, sem fingir que existe consistência perfeita quando não houver suporte.
+Estados da geração
+Implemente estados reais:
+Aguardando.
+Na fila.
+Processando.
+Concluído.
+Falhou.
+Cancelado.
+Mostre progresso quando o provedor fornecer informações suficientes.
+Se não houver progresso percentual disponível, apresente um estado de processamento honesto.
+Permita tentar novamente uma geração que falhou.
+4. AVATAR STUDIO — AVATARES QUE REALMENTE FALAM
+O módulo atual não pode se limitar a exibir fotografias.
+Quero um verdadeiro estúdio de criação de avatares falantes.
+Avatares disponíveis
+Crie uma biblioteca organizada de avatares:
+Masculinos.
+Femininos.
+Jovens adultos.
+Adultos.
+Idosos.
+Diferentes aparências.
+Diferentes estilos profissionais.
+Diferentes roupas e ambientes.
+Não invente vídeos de demonstração. Utilize apenas recursos reais, identificados corretamente.
+Avatar personalizado
+Permita ao usuário:
+Enviar uma fotografia.
+Visualizar a imagem.
+Configurar o avatar.
+Escrever o texto que será falado.
+Escolher uma voz.
+Gerar o áudio.
+Gerar o vídeo do avatar falando.
+Visualizar o resultado.
+Baixar o vídeo.
+Integração audiovisual
+Avalie e implemente provedores reais, como:
+D-ID para geração de avatares falantes.
+HeyGen, caso exista acesso à API apropriada.
+Outros provedores com APIs oficiais compatíveis.
+O avatar deve apresentar, conforme os recursos do provedor:
+Sincronização labial.
+Movimento da boca.
+Expressões faciais.
+Movimento da cabeça.
+Movimento corporal.
+Gestos.
+Fala sincronizada com áudio.
+Não apresente uma fotografia com uma faixa de áudio como avatar animado.
+Se determinado provedor não oferecer alguma dessas capacidades, informe claramente.
+Avatar com roteiro
+Permita:
+Textos longos.
+Roteiros divididos em cenas.
+Pausas.
+Diferentes emoções.
+Diferentes vozes.
+Legendas.
+Exportação do vídeo final.
+5. VOICE STUDIO — ESTÚDIO PROFISSIONAL DE VOZ
+Crie um módulo completo de geração de voz.
+Avalie integrações com:
+ElevenLabs.
+Google Cloud / Gemini TTS.
+Outros provedores oficiais adequados.
+Funcionalidades
+Texto para fala.
+Seleção de voz.
+Seleção de idioma.
+Controle de velocidade.
+Controle de estabilidade, quando suportado.
+Controle de estilo, quando suportado.
+Emoções, quando suportadas.
+Pausas.
+Pronúncia.
+Entonação.
+Prévia do áudio.
+Download em formatos compatíveis.
+Idiomas
+Suporte, conforme a disponibilidade real dos provedores:
+Português brasileiro.
+Inglês.
+Espanhol.
+Francês.
+Alemão.
+Italiano.
+Chinês.
+Japonês.
+Coreano.
+Árabe.
+Voz personalizada
+Permita gravação ou upload de áudio para clonagem de voz, somente quando o provedor oferecer esse recurso.
+Implemente consentimento explícito e verificação de autorização para clonagem.
+Não prometa 70 vozes se a conta ou o provedor não disponibilizar essa quantidade. Exiba apenas vozes realmente disponíveis.
+6. IMAGE STUDIO — GERAÇÃO DE IMAGENS
+Crie um gerador de imagens integrado ao restante da plataforma.
+Permita:
+Texto para imagem.
+Imagem de referência.
+Variações.
+Edição de imagem.
+Remoção de fundo.
+Expansão de imagem, quando suportada.
+Diferentes estilos visuais.
+Diferentes proporções.
+Diferentes resoluções.
+Estilos:
+Fotorealista.
+Cinematográfico.
+Anime.
+3D.
+Cartoon.
+Ilustração.
+Pintura digital.
+Pixel art.
+Minimalista.
+Publicitário.
+Infográfico.
+Motion design.
+Cada geração deve respeitar o prompt e produzir resultados próprios.
+Não utilize sempre as mesmas imagens de demonstração.
+7. AI VIDEO ASSISTANT — ASSISTENTE CRIATIVO
+Implemente um assistente de IA que ajude a transformar ideias em vídeos.
+Ele deve conseguir:
+Desenvolver ideias.
+Criar roteiros.
+Criar títulos.
+Criar ganchos.
+Criar chamadas para ação.
+Dividir roteiros em cenas.
+Criar prompts visuais.
+Recomendar estilos.
+Sugerir movimentos de câmera.
+Criar descrições de personagens.
+Sugerir trilhas sonoras.
+Criar legendas.
+Adaptar vídeos para diferentes redes sociais.
+O assistente deve compreender o contexto do projeto atual.
+Exemplo:
+O usuário escreve: "Crie um vídeo publicitário de 30 segundos para uma empresa de tecnologia."
+O sistema deve:
+Desenvolver o roteiro.
+Dividir o roteiro em cenas.
+Criar um prompt visual individual para cada cena.
+Permitir revisão.
+Gerar os elementos audiovisuais.
+Montar o projeto na timeline.
+Permitir edição.
+Exportar o resultado.
+Não gere somente um texto e diga que o vídeo está pronto.
+8. EDITOR PROFISSIONAL DE VÍDEO
+Este módulo deve funcionar como um editor audiovisual real.
+Use uma arquitetura de timeline e processamento de mídia, aproveitando o FFmpeg já existente no projeto quando estiver corretamente implementado.
+Timeline
+Implemente:
+Múltiplas faixas.
+Vídeo.
+Áudio.
+Imagens.
+Textos.
+Legendas.
+Elementos gráficos.
+Sobreposições.
+Cortes.
+Divisão de clipes.
+Reordenação.
+Redimensionamento.
+Ajuste de duração.
+Zoom na timeline.
+Navegação por tempo.
+Reprodução e pausa.
+Pré-visualização.
+Ferramentas de edição
+Cortar.
+Dividir.
+Excluir.
+Duplicar.
+Mover.
+Redimensionar.
+Ajustar velocidade.
+Alterar volume.
+Fade in.
+Fade out.
+Transições.
+Filtros.
+Correção de cor.
+Brilho.
+Contraste.
+Saturação.
+Temperatura.
+Recorte.
+Rotação.
+Chroma key.
+Máscaras.
+Camadas.
+Keyframes, quando implementados no mecanismo de renderização.
+Textos e legendas
+Adicionar títulos.
+Subtítulos.
+Legendas.
+Animações de texto.
+Fontes.
+Cores.
+Tamanho.
+Posicionamento.
+Contorno.
+Sombra.
+Fundo.
+Áudio
+Adicionar músicas.
+Adicionar narrações.
+Ajustar volume.
+Cortar áudio.
+Sincronizar.
+Adicionar efeitos sonoros.
+Controlar faixas independentes.
+Exportação
+Utilize FFmpeg para produzir arquivos finais reais.
+Implemente:
+MP4.
+Resolução selecionável.
+Proporção selecionável.
+Qualidade selecionável.
+FPS compatível.
+Codificação de áudio e vídeo.
+Barra ou estado de renderização.
+Download do arquivo final.
+O vídeo exportado deve corresponder à timeline, não apenas ao primeiro clipe.
+9. SISTEMA DE LEGENDAS
+Implemente:
+Transcrição automática de áudio.
+Legendas sincronizadas.
+Edição manual.
+Diferentes estilos.
+Destaque de palavras.
+Controle de posição.
+Exportação de legendas.
+Legendas incorporadas ao vídeo.
+Utilize serviços de transcrição reais, quando necessário.
+Não gere legendas fictícias.
+10. MUSIC STUDIO E SOUND DESIGN
+Implemente ferramentas de áudio para:
+Música de fundo.
+Efeitos sonoros.
+Narração.
+Ambientes.
+Ajuste de volume.
+Sincronização.
+Fade.
+Mixagem.
+Se integrar geração de música por IA, utilize apenas provedores com API oficial e permissão de uso adequada.
+Não apresente músicas inexistentes ou arquivos que não foram gerados.
+11. TEMPLATES E PRESETS
+Crie uma biblioteca de modelos para:
+Reels.
+TikTok.
+YouTube Shorts.
+Vídeos institucionais.
+Anúncios.
+Vídeos de vendas.
+Apresentações.
+Vídeos educacionais.
+Infográficos.
+Conteúdo para empresas.
+Vídeos com avatar.
+Os templates devem ser projetos editáveis, com estrutura de cenas, textos, estilos e configurações.
+Não devem ser apenas imagens estáticas.
+12. GERENCIAMENTO DE PROJETOS E ARQUIVOS
+Implemente um sistema persistente para:
+Criar projetos.
+Renomear projetos.
+Duplicar projetos.
+Excluir projetos.
+Salvar automaticamente.
+Recuperar projetos.
+Visualizar histórico.
+Organizar pastas.
+Importar arquivos.
+Exportar arquivos.
+Armazenar imagens.
+Armazenar vídeos.
+Armazenar áudios.
+Não dependa exclusivamente da memória temporária do navegador.
+Os arquivos gerados precisam ser armazenados de maneira persistente.
+Considere o armazenamento em nuvem com URLs seguras e controle de acesso.
+13. SISTEMA DE CRÉDITOS E CUSTOS
+O aplicativo deve possuir um sistema transparente de créditos.
+Implemente:
+Saldo de créditos.
+Histórico de consumo.
+Custo estimado antes da geração.
+Registro do custo real.
+Débito após confirmação de sucesso, conforme as regras definidas.
+Estorno em falhas elegíveis.
+Limites de uso.
+Controle contra cobranças duplicadas.
+O custo deve variar conforme o serviço, o modelo, a duração, a resolução e o consumo real.
+Não invente custos ou prometa gerações ilimitadas quando houver cobrança por API.
+14. INTERFACE E EXPERIÊNCIA DO USUÁRIO
+Preserve a identidade visual premium do Alfonsio AI.
+A interface deve transmitir:
+Tecnologia.
+Sofisticação.
+Criatividade.
+Profissionalismo.
+Facilidade de uso.
+Utilize:
+Tema escuro refinado.
+Hierarquia visual clara.
+Espaçamentos consistentes.
+Tipografia profissional.
+Ícones coerentes.
+Microinterações.
+Animações discretas.
+Feedback visual.
+Estados de carregamento.
+Mensagens de erro compreensíveis.
+Não sacrifique a usabilidade para deixar a interface mais decorada.
+Todas as telas devem funcionar em computadores, tablets e celulares, respeitando as limitações de edição em telas pequenas.
+15. IDIOMAS DO APLICATIVO
+Implemente internacionalização real.
+Idiomas:
+Português brasileiro.
+Inglês.
+Espanhol.
+Francês.
+Alemão.
+Italiano.
+Chinês.
+Japonês.
+Coreano.
+Árabe.
+Todos os elementos da interface devem acompanhar o idioma selecionado.
+Inclua suporte a RTL para árabe.
+Não traduza apenas a página inicial.
+16. SEGURANÇA E CONFIABILIDADE
+Implemente:
+Validação de entradas.
+Proteção das rotas.
+Autenticação segura.
+Controle de permissões.
+Proteção de chaves.
+Limites de requisições.
+Validação de uploads.
+Controle de tamanho e formato de arquivos.
+Tratamento de erros de provedores.
+Logs sem exposição de dados secretos.
+Proteção contra duplicação de tarefas.
+Cancelamento de operações quando possível.
+Nunca coloque API keys diretamente no código público.
+17. INTEGRAÇÕES E CONFIGURAÇÃO DOS PROVEDORES
+Crie uma camada de integração independente para cada serviço.
+Avalie oficialmente e implemente, quando disponível:
+Serviço	Finalidade
+Google Veo	Geração de vídeos
+Google Gemini	Assistente e geração de conteúdo
+ElevenLabs	Vozes e síntese de fala
+D-ID	Avatares falantes
+HeyGen	Avatares e vídeos, caso haja API disponível
+FFmpeg	Renderização e montagem audiovisual
+Serviço de armazenamento	Arquivos e mídias
+Banco de dados	Projetos, usuários e histórico
+Para cada provedor:
+Confira a documentação oficial.
+Confirme o endpoint.
+Confirme a autenticação.
+Confira os modelos disponíveis.
+Confira os parâmetros.
+Implemente a requisição real.
+Implemente o tratamento de erros.
+Implemente o acompanhamento do processamento.
+Armazene o resultado.
+Teste o fluxo completo.
+Não invente endpoints, modelos, bibliotecas ou parâmetros.
+Se não houver credenciais disponíveis, implemente a estrutura de integração e identifique a variável de ambiente necessária.
+Não apresente a integração como funcional até que ela tenha sido testada com credenciais válidas.
+18. TESTES OBRIGATÓRIOS
+Crie testes para os principais fluxos.
+Teste 1 — Vídeo
+Entrada: prompt de uma pessoa caminhando em uma praia ao pôr do sol.
+Resultado esperado:
+Uma geração real é enviada ao provedor.
+O resultado é um vídeo.
+O vídeo é armazenado.
+O usuário consegue reproduzir e baixar.
+Teste 2 — Cenas
+Entrada: roteiro com três cenas diferentes.
+Resultado esperado:
+Três cenas com identificadores diferentes.
+Prompts específicos.
+Mídias correspondentes.
+Nenhuma reutilização indevida de arquivos demonstrativos.
+Teste 3 — Avatar
+Entrada: fotografia autorizada e texto.
+Resultado esperado:
+Geração de áudio.
+Geração de vídeo com avatar falando.
+Sincronização labial fornecida pelo serviço.
+Download do vídeo.
+Teste 4 — Voz
+Entrada: texto em português brasileiro.
+Resultado esperado:
+Áudio real.
+Voz selecionada.
+Reprodução.
+Download.
+Teste 5 — Editor
+Entrada: vídeo, áudio e texto.
+Resultado esperado:
+Elementos na timeline.
+Reprodução.
+Edição.
+Renderização.
+Arquivo MP4 final.
+Teste 6 — Persistência
+Resultado esperado:
+O projeto permanece salvo após atualizar a página.
+O usuário consegue abrir novamente o projeto.
+Os arquivos continuam disponíveis.
+Teste 7 — Falhas
+Simule:
+API indisponível.
+Chave inválida.
+Upload inválido.
+Falha de renderização.
+Falta de créditos.
+Timeout.
+O aplicativo deve informar o problema sem fingir sucesso.
+19. ORDEM DE IMPLEMENTAÇÃO
+Não tente implementar tudo superficialmente de uma só vez.
+Siga esta ordem:
+FASE 1 — Auditoria e correção estrutural
+Inspecionar o código.
+Identificar funções falsas.
+Corrigir arquitetura.
+Corrigir rotas.
+Corrigir armazenamento.
+Eliminar dados demonstrativos apresentados como resultados reais.
+FASE 2 — Geração audiovisual
+Integrar geração real de vídeos.
+Implementar geração por cenas.
+Implementar armazenamento.
+Testar geração e download.
+FASE 3 — Voz e avatares
+Integrar TTS.
+Implementar Voice Studio.
+Integrar avatar falante.
+Implementar sincronização labial.
+Testar o fluxo completo.
+FASE 4 — Editor
+Corrigir timeline.
+Implementar edição real.
+Integrar renderização FFmpeg.
+Implementar exportação.
+FASE 5 — Recursos complementares
+Image Studio.
+Legendas.
+Música.
+Templates.
+Assistente criativo.
+FASE 6 — Finalização
+Internacionalização.
+Sistema de créditos.
+Segurança.
+Responsividade.
+Testes gerais.
+Correção de bugs.
+20. COMO VOCÊ DEVE TRABALHAR
+Não responda apenas com uma lista de sugestões.
+Você deve trabalhar no código existente.
+Para cada fase:
+Inspecione os arquivos relevantes.
+Explique brevemente o problema encontrado.
+Implemente a correção.
+Atualize os arquivos necessários.
+Execute os testes disponíveis.
+Corrija os erros encontrados.
+Informe o que foi efetivamente concluído.
+Informe o que depende de credenciais ou serviços externos.
+Se houver limitações do ambiente, explique exatamente o que não foi possível executar.
+Não esconda erros.
+Não declare uma funcionalidade como concluída apenas porque a interface foi criada.
+Não substitua implementações reais por mocks para fazer os testes parecerem aprovados.
+Quando precisar de uma API key, informe:
+Qual serviço precisa dela.
+Onde criar a credencial.
+Qual variável de ambiente utilizar.
+Como configurar com segurança.
+Não solicite que o usuário compartilhe senhas ou chaves secretas na conversa.
+RESULTADO FINAL ESPERADO
+Quero que o Alfonsio AI seja uma plataforma integrada de criação audiovisual com IA, na qual o usuário consiga:
+Criar um roteiro.
+Transformar o roteiro em cenas.
+Gerar imagens e vídeos reais.
+Criar personagens e avatares.
+Fazer avatares falarem.
+Gerar narrações profissionais.
+Criar legendas.
+Adicionar música e efeitos.
+Editar tudo em uma timeline profissional.
+Renderizar o projeto.
+Exportar o vídeo final.
+Salvar e recuperar seus projetos.
+A prioridade absoluta é a funcionalidade real.
+Prefiro dez recursos verdadeiramente funcionais a cinquenta ferramentas que só parecem funcionar.
+Comece agora pela auditoria do projeto atual. Não apague a estrutura existente sem justificativa. Identifique os problemas, corrija-os e avance fase por fase até obter um aplicativo audiovisual realmente funcional.
+O nome do produto é ALFONSIO AI.
+O objetivo é construir um produto SaaS profissional, escalável e confiável — não um protótipo de apresentação.
+ALFONSIO AI — PROMPT DE CORREÇÃO, IMPLEMENTAÇÃO E ATIVAÇÃO COMPLETA
+MISSÃO PRINCIPAL
+Você está trabalhando no código-fonte de um aplicativo chamado ALFONSIO AI, uma plataforma profissional de criação e edição de vídeos com inteligência artificial.
+Sua missão é corrigir os erros existentes, eliminar funcionalidades falsas, implementar motores reais de geração audiovisual e transformar o aplicativo em um sistema funcional de ponta a ponta.
+NÃO quero outro protótipo. NÃO quero apenas uma interface bonita. NÃO quero botões que simulam operações. Quero que o aplicativo realmente gere vídeos, avatares falantes, narrações e arquivos MP4 editáveis.
+Trabalhe diretamente sobre o projeto existente. Preserve tudo o que estiver funcionando e substitua apenas aquilo que estiver incorreto, incompleto ou simulado.
+Não responda apenas com instruções. Inspecione, altere e implemente o código.
+PARTE 1 — AUDITORIA E CORREÇÃO DOS ERROS EXISTENTES
+Antes de implementar novos recursos, examine todo o projeto.
+Investigue especialmente:
+Por que diferentes prompts estão produzindo as mesmas imagens e cenas.
+Por que a geração de vídeos está entregando imagens estáticas com zoom.
+Por que os avatares são apenas fotografias.
+Por que os avatares não falam nem movimentam a boca.
+Por que as vozes disponíveis não correspondem a uma biblioteca real de vozes.
+Por que a timeline não funciona como um editor audiovisual verdadeiro.
+Por que alguns botões não executam operações reais.
+Por que determinadas integrações de IA não produzem arquivos audiovisuais.
+Por que os arquivos gerados não são corretamente importados para o editor.
+Por que os resultados podem desaparecer ou não ser armazenados corretamente.
+Procure por:
+Dados fictícios.
+Mídias demonstrativas utilizadas como resultados reais.
+Prompts fixos.
+URLs de mídia repetidas.
+Respostas simuladas.
+Funções vazias.
+Endpoints incorretos.
+Modelos inexistentes ou incompatíveis.
+Erros de autenticação.
+Erros de processamento.
+Falhas de armazenamento.
+Problemas de comunicação entre frontend e backend.
+Remova os comportamentos falsos.
+Não apague recursos funcionais apenas para simplificar o desenvolvimento.
+Ao final da auditoria, faça as correções diretamente nos arquivos relevantes.
+PARTE 2 — MOTOR REAL DE GERAÇÃO DE VÍDEOS COM GOOGLE VEO 3.1
+Esta é a prioridade máxima do projeto.
+Implemente uma integração real com o Google Veo 3.1, utilizando a API oficial compatível com o ambiente disponível.
+Modelo prioritário para a primeira versão:
+Veo 3.1 Fast.
+Avalie também:
+Veo 3.1 Standard.
+Veo 3.1 Lite, quando disponível na API escolhida.
+Antes de implementar, consulte a documentação oficial e confirme:
+Identificador correto do modelo.
+Endpoint.
+Método de autenticação.
+Parâmetros obrigatórios.
+Formatos de entrada.
+Formatos de saída.
+Limites de duração.
+Resoluções disponíveis.
+Proporções disponíveis.
+Funcionamento das operações assíncronas.
+Forma de consultar o estado da geração.
+Forma de recuperar o vídeo final.
+Não utilize nomes de modelos antigos ou inventados.
+Funcionalidades obrigatórias
+O usuário deve conseguir:
+Digitar um prompt.
+Escolher o modelo.
+Escolher a proporção.
+Escolher a qualidade disponível.
+Definir a duração dentro dos limites suportados.
+Gerar um vídeo real.
+Acompanhar o processamento.
+Visualizar o resultado.
+Baixar o vídeo.
+Importar automaticamente o vídeo para o editor.
+Implemente:
+Texto para vídeo.
+Imagem para vídeo, quando suportado.
+Referências visuais, quando suportadas.
+Geração de cenas independentes.
+Diferentes movimentos de câmera.
+Movimentos de personagens.
+Ambientes e iluminação.
+Estilos cinematográficos.
+Variações de geração.
+PROBLEMA DAS CENAS REPETIDAS
+Corrija definitivamente o comportamento que faz diferentes prompts produzirem as mesmas mídias.
+Cada geração deve receber o prompt efetivamente escrito pelo usuário.
+Cada cena deve ter:
+ID exclusivo.
+Prompt individual.
+Configuração individual.
+Requisição própria ao provedor, quando necessário.
+Resultado audiovisual próprio.
+Arquivo armazenado individualmente.
+Não utilize uma imagem fixa como substituto de uma geração de vídeo.
+Não reutilize resultados anteriores sem solicitação explícita do usuário.
+Se a geração falhar, mostre o erro real. Não coloque uma imagem aleatória no lugar.
+PARTE 3 — GERAÇÃO AUTOMÁTICA DE VÍDEOS POR ROTEIRO
+Implemente um fluxo chamado AI Director.
+O usuário poderá informar, por exemplo:
+"Crie um anúncio cinematográfico de 30 segundos para uma empresa de tecnologia."
+O sistema deverá:
+Interpretar a ideia.
+Criar um roteiro.
+Dividir o roteiro em cenas.
+Criar um prompt visual específico para cada cena.
+Definir enquadramentos e movimentos.
+Permitir que o usuário edite o roteiro.
+Enviar cada cena para geração real.
+Aguardar os resultados.
+Armazenar os vídeos.
+Organizar tudo no editor.
+Teste obrigatório
+Utilize quatro prompts diferentes para gerar quatro cenas diferentes.
+Exemplo:
+Cena 1: Uma cidade futurista durante a noite, com carros elétricos circulando.
+Cena 2: Uma pessoa trabalhando em um escritório tecnológico moderno.
+Cena 3: Um close cinematográfico de um smartphone exibindo uma aplicação.
+Cena 4: Uma equipe comemorando o lançamento de um produto.
+As quatro cenas devem possuir resultados próprios e corresponder aos respectivos prompts.
+Não considere o teste aprovado se apenas quatro imagens genéricas forem exibidas.
+PARTE 4 — AVATAR STUDIO REAL COM D-ID + ELEVENLABS
+Implemente a integração entre D-ID e ElevenLabs.
+O objetivo é permitir que o usuário crie um apresentador virtual que realmente fale.
+D-ID
+Utilize a API oficial do D-ID para transformar uma imagem autorizada em um vídeo de avatar falante.
+Implemente:
+Upload de fotografia.
+Seleção da imagem.
+Configuração do avatar.
+Envio da requisição.
+Identificador da geração.
+Consulta do estado do processamento.
+Recuperação do resultado.
+Armazenamento do MP4.
+Importação para o editor.
+O avatar deve apresentar movimento labial sincronizado com o áudio, de acordo com as capacidades do serviço.
+Não exiba apenas a fotografia acompanhada de áudio.
+ElevenLabs
+Utilize a API oficial do ElevenLabs para gerar a narração.
+O fluxo deve ser:
+Usuário escolhe um avatar.
+Usuário escreve o texto.
+Usuário escolhe uma voz.
+ElevenLabs gera o áudio.
+O sistema armazena o áudio.
+O áudio é enviado ao fluxo de geração do D-ID como entrada compatível.
+D-ID gera o vídeo do avatar falando.
+O MP4 é recuperado.
+O vídeo é enviado ao editor.
+Confirme na documentação do D-ID o formato de entrada de áudio suportado e implemente a integração de acordo com a especificação oficial.
+Não presuma que qualquer URL de áudio ou formato será aceito.
+Biblioteca de vozes
+Implemente pelo menos 10 opções de vozes reais, caso estejam disponíveis nas credenciais e no plano conectado.
+Cada voz deve apresentar:
+Nome.
+Idioma.
+Identificador real do provedor.
+Prévia de áudio, quando disponível.
+Características da voz.
+Não crie dez nomes diferentes que apontam para a mesma voz.
+Implemente também:
+Português brasileiro.
+Inglês.
+Espanhol.
+Francês.
+Alemão.
+Italiano.
+Chinês.
+Japonês.
+Coreano.
+Árabe.
+A disponibilidade deve respeitar os idiomas efetivamente suportados pelo modelo selecionado.
+Recursos adicionais
+Ajuste de velocidade.
+Estilo de fala.
+Entonação.
+Emoção, quando suportada.
+Pausas.
+Narração por roteiro.
+Geração de áudio separado.
+Download do áudio.
+Download do vídeo final.
+PARTE 5 — CONEXÃO AUTOMÁTICA ENTRE TODOS OS MÓDULOS
+Todos os motores devem conversar entre si.
+Implemente esta arquitetura:
+USUÁRIO
+↓
+PROJETO
+↓
+AI DIRECTOR
+↓
+ROTEIRO E STORYBOARD
+↓
+GERENCIADOR DE CENAS
+↓
+┌─────────────────────┬─────────────────────┐
+│ GOOGLE VEO 3.1 │ D-ID + ELEVENLABS │
+│ Geração de vídeos │ Avatar e narração │
+└─────────────────────┴─────────────────────┘
+↓
+ARMAZENAMENTO DE MÍDIAS
+↓
+EDITOR PROFISSIONAL
+↓
+TIMELINE E PRÉ-VISUALIZAÇÃO
+↓
+FFMPEG / REMOTION
+↓
+EXPORTAÇÃO MP4
+Cada módulo deve executar sua função específica.
+O resultado de um módulo deve ser automaticamente disponibilizado aos módulos seguintes.
+Não crie integrações isoladas que não se comunicam.
+PARTE 6 — EDITOR PROFISSIONAL E TIMELINE FUNCIONAL
+Corrija a timeline existente.
+Ela deve aceitar:
+Vídeos gerados pelo Veo.
+Vídeos de avatares do D-ID.
+Narrações do ElevenLabs.
+Imagens.
+Músicas.
+Efeitos sonoros.
+Textos.
+Legendas.
+Implemente:
+Múltiplas faixas.
+Reprodução.
+Pausa.
+Cortes.
+Divisão de clipes.
+Reordenação.
+Ajuste de duração.
+Controle de volume.
+Sincronização de áudio e vídeo.
+Sobreposição.
+Transições.
+Textos.
+Legendas.
+Ajustes de imagem.
+Preview.
+Salvamento automático.
+Utilize o FFmpeg já existente, caso esteja corretamente implementado, e complemente com Remotion quando necessário e tecnicamente adequado.
+Exportação
+Implemente renderização real.
+O arquivo final deve:
+Ser MP4.
+Conter todas as cenas.
+Respeitar a ordem da timeline.
+Manter a sincronização de áudio.
+Incluir textos e legendas.
+Aplicar transições e efeitos configurados.
+Ter resolução e FPS selecionáveis dentro das capacidades implementadas.
+Não exiba uma mensagem de exportação concluída sem produzir um arquivo válido.
+PARTE 7 — ARMAZENAMENTO E PERSISTÊNCIA
+Implemente armazenamento persistente para:
+Vídeos.
+Áudios.
+Imagens.
+Avatares.
+Projetos.
+Roteiros.
+Cenas.
+Arquivos exportados.
+Utilize uma solução compatível com o projeto, como Firebase ou Supabase, ou outra solução já existente e funcional.
+Os resultados de provedores com URLs temporárias devem ser baixados e armazenados de maneira persistente antes que expirem.
+Não dependa de URLs temporárias para manter os vídeos disponíveis.
+Garanta que os arquivos estejam vinculados ao usuário e ao projeto correto.
+PARTE 8 — SISTEMA DE CRÉDITOS E CUSTOS
+Implemente controle de custos para evitar consumo ilimitado das APIs.
+Utilize os preços e condições reais dos provedores, consultando suas páginas oficiais.
+Como referência de planejamento, os preços publicados anteriormente para Veo 3.1 incluíam:
+Fast 720p: US$ 0,10 por segundo.
+Fast 1080p: US$ 0,12 por segundo.
+Standard 720p/1080p: US$ 0,40 por segundo.
+Lite 720p: US$ 0,05 por segundo.
+Esses valores devem ser conferidos novamente antes de serem utilizados no aplicativo.
+Implemente:
+Estimativa de custo antes da geração.
+Saldo de créditos.
+Registro de consumo.
+Débito correto.
+Estorno em falhas elegíveis.
+Proteção contra cobranças duplicadas.
+Histórico de operações.
+Não anuncie geração ilimitada quando houver custos externos.
+PARTE 9 — BACKEND E INTEGRAÇÕES REAIS
+Organize as integrações em serviços independentes:
+veoService
+didService
+elevenLabsService
+mediaStorageService
+renderService
+creditService
+Os nomes podem ser adaptados à estrutura existente, mas mantenha responsabilidades separadas.
+Implemente:
+Rotas backend reais.
+Validação das requisições.
+Autenticação.
+Tratamento de erros.
+Processamento assíncrono.
+Consulta de status.
+Retentativas controladas.
+Cancelamento quando suportado.
+Logs.
+Armazenamento de resultados.
+Todas as chaves devem ficar no backend.
+Crie um .env.example com as variáveis necessárias, como:
+GOOGLE_AI_API_KEY
+GOOGLE_CLOUD_PROJECT
+GOOGLE_CLOUD_LOCATION
+DID_API_KEY
+ELEVENLABS_API_KEY
+STORAGE_CONFIGURATION
+Ajuste os nomes de acordo com o mecanismo de autenticação efetivamente escolhido.
+Não invente uma API key nem solicite que o usuário coloque credenciais secretas diretamente no código.
+Se a integração exigir configuração de conta, projeto, faturamento ou permissões, explique precisamente o procedimento.
+PARTE 10 — CORREÇÃO DE INTERFACE E EXPERIÊNCIA
+Preserve a identidade visual atual do Alfonsio AI.
+Não faça uma reformulação visual desnecessária.
+Corrija:
+Botões sem funcionamento.
+Menus quebrados.
+Erros de navegação.
+Estados de carregamento.
+Mensagens de erro.
+Indicadores de processamento.
+Componentes que exibem informações falsas.
+Falhas de responsividade.
+Todas as funcionalidades devem apresentar seu estado verdadeiro.
+Se um provedor não estiver conectado, mostre claramente a necessidade de configuração.
+PARTE 11 — TESTES DE ACEITAÇÃO OBRIGATÓRIOS
+Não considere a implementação concluída sem executar os testes possíveis.
+TESTE A — GERAÇÃO DE VÍDEO
+Digite um prompt e gere um vídeo usando Veo 3.1 Fast.
+Resultado obrigatório:
+Requisição real.
+Processamento real.
+Vídeo real.
+Reprodução.
+Download.
+TESTE B — QUATRO CENAS
+Envie quatro prompts diferentes.
+Resultado obrigatório:
+Quatro requisições ou operações de geração correspondentes.
+Quatro resultados próprios.
+Quatro arquivos diferentes.
+Correspondência entre cada prompt e seu resultado.
+TESTE C — AVATAR FALANTE
+Envie uma fotografia autorizada e um roteiro.
+Resultado obrigatório:
+ElevenLabs gera o áudio.
+D-ID recebe uma entrada compatível.
+D-ID gera um vídeo.
+O avatar fala com movimento labial.
+O vídeo é armazenado e pode ser baixado.
+TESTE D — DEZ VOZES
+Verifique a disponibilidade de pelo menos dez vozes reais.
+Resultado obrigatório:
+Identificadores válidos.
+Vozes realmente distintas.
+Geração de áudio funcional.
+TESTE E — EDITOR
+Importe os vídeos e áudios gerados.
+Resultado obrigatório:
+Timeline funcional.
+Reprodução.
+Sincronização.
+Edição.
+Exportação MP4.
+TESTE F — PERSISTÊNCIA
+Atualize a página e reabra o projeto.
+Resultado obrigatório:
+Projetos preservados.
+Mídias disponíveis.
+Histórico preservado.
+TESTE G — TRATAMENTO DE ERROS
+Teste credenciais inválidas, falhas de API, timeout e falha de renderização.
+Resultado obrigatório:
+Mensagens reais.
+Nenhum falso sucesso.
+Nenhuma mídia genérica substituindo o resultado.
+PARTE 12 — EXECUÇÃO DO TRABALHO
+Trabalhe diretamente nos arquivos do projeto.
+Siga esta ordem:
+ETAPA 1: Audite o código e corrija os erros que impedem a geração.
+ETAPA 2: Implemente e teste o Google Veo 3.1 Fast.
+ETAPA 3: Implemente D-ID e ElevenLabs.
+ETAPA 4: Conecte os resultados ao editor.
+ETAPA 5: Corrija a timeline e a exportação MP4.
+ETAPA 6: Implemente persistência, créditos e segurança.
+ETAPA 7: Execute os testes de aceitação e corrija os problemas encontrados.
+Não pare depois de criar os arquivos ou interfaces.
+Execute os testes disponíveis, verifique os resultados e corrija os erros.
+Se não tiver acesso às credenciais, implemente o código de integração e deixe a configuração claramente documentada. Não finja que a geração foi testada.
+Se houver limitações de acesso à API, explique exatamente quais são e continue implementando tudo o que puder ser desenvolvido e testado sem elas.
+RELATÓRIO FINAL OBRIGATÓRIO
+Ao terminar, apresente:
+Erros encontrados.
+Erros corrigidos.
+Arquivos modificados.
+Integrações implementadas.
+Integrações que ainda dependem de credenciais.
+Testes executados.
+Testes aprovados.
+Testes que falharam.
+Problemas restantes.
+Instruções exatas para ativar os serviços.
+Não marque como concluído algo que não foi efetivamente testado.
+OBJETIVO FINAL
+O Alfonsio AI deve permitir que qualquer usuário:
+Escreva uma ideia.
+Gere um roteiro.
+Transforme o roteiro em cenas.
+Gere vídeos reais com Google Veo 3.1.
+Crie um avatar falante com D-ID.
+Gere narrações com ElevenLabs.
+Utilize pelo menos dez vozes reais disponíveis.
+Importe automaticamente todas as mídias.
+Edite tudo em uma timeline profissional.
+Exporte um vídeo MP4 verdadeiro.
+PRIORIDADE ABSOLUTA: CORRIGIR O QUE ESTÁ QUEBRADO E FAZER A GERAÇÃO AUDIOVISUAL FUNCIONAR DE VERDADE.
+Não quero uma nova demonstração. Quero a implementação real no projeto existente.
+Comece imediatamente pela auditoria e pela correção dos problemas de geração de vídeo.

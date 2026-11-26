@@ -1,0 +1,6 @@
+{
+  "name": "Alfonsio AI",
+  "description": "Plataforma profissional de criação, geração e edição de vídeos com inteligência artificial, timeline multi-trilhas, estúdio de animações, avatares e vozes.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
